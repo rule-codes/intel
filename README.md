@@ -28,7 +28,3 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 ### Intel
 
 - `Intel` (enum)
-
-## Laws
-
-- `Intel` is an uninhabited namespace. A package named `intel-x` declares `Intel.X` beneath it and depends on this package.
