@@ -1,4 +1,4 @@
-# intel
+# intel-publications
 
 Use this package when you write a package for an Intel document and need the shared Intel namespace to put it in.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/intel", branch: "main")`
-- `.product(name: "Intel", package: "intel")`
+- `.package(url: "https://github.com/rule-codes/intel-publications", branch: "main")`
+- `.product(name: "Intel", package: "intel-publications")`
 
 ## Products
 
